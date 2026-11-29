@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "inventorystealer",
+  "version": "${version}",
+  "name": "Inventory Stealer",
+  "description": "Adds the Inventory Stealer enchantment: a player killed with it loses their whole inventory even with keepInventory on, and the item destroys itself. Server-side only: players need no mods.",
+  "authors": ["Your Name"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.inventorystealer.InventoryStealer"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
